@@ -10,6 +10,10 @@ sudo dpkg-reconfigure -plow dash
 
 //select enter or next till finish,then configure the environment as below:
 
+export CROSS_COMPILE=arm-xilinx-linux-gnueabi-
+
+export PATH=/root/CodeSourcery/Sourcery_CodeBench_Lite_for_Xilinx_GNU_Linux/bin:$PATH
+
 gedit /etc/environment
 
 //modify the environment as 
