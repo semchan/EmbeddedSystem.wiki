@@ -25,6 +25,15 @@ arm-xilinx-linux-gnueabi-gcc -v
 
 apt install device-tree-compiler
 
+apt-get install libssl-dev
+
 generate ".dtb"
 
 dtc -I dts -O dtb -o system.dtb system.dts
+
+root@sem-VirtualBox:/home/sem/zedboard/u-boot-xlnx-xilinx-v2015.4# make ARCH=arm CROSS_COMPLE=arm-xilinx-linux-gnueabi- zynq_zed_config
+
+root@sem-VirtualBox:/home/sem/zedboard/u-boot-xlnx-xilinx-v2015.4# make ARCH=arm CROSS_COMPILE=arm-xilinx-linux-gnueabi-
+
+root@sem-VirtualBox:/home/sem/zedboard/u-boot-xlnx-xilinx-v2015.4# mv u-boot u-boot.elf
+
