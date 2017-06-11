@@ -22,4 +22,9 @@ PATH="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/u
 */
 
 arm-xilinx-linux-gnueabi-gcc -v
+
 apt install device-tree-compiler
+
+generate ".dtb"
+
+dtc -I dts -O dtb -o system.dtb system.dts
